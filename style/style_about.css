@@ -1,0 +1,49 @@
+/* halaman about */
+/* container about */
+.container_about {
+    height: 450px;
+    width: 690px;
+    position: absolute;
+    background-color: white;
+    border-radius: 5px;
+    margin-left: 510px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+.container_about:hover {
+    background-color: #f0f0f0;
+    box-shadow: 15px 15px 15px rgba(0,0,0,0.3);
+    transition: box-shadow 0.3s ease-in-out;
+}
+
+/* isian container about */
+.container_about h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+    margin-left: 20px;
+    color: black;
+}
+
+.container_about h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    margin-left: 20px;
+}
+
+.container_about p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    margin-left: 20px;
+    color: black;
+}
+
+.call_center { 
+    text-align: center;
+}
+
+.variant_service { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    margin-left: 20px;
+}

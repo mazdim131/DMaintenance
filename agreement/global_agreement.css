@@ -1,0 +1,66 @@
+.tittle_log_agreement {
+    text-align: center;
+    margin-top: 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+    color: black;
+}
+
+.detail_log_agreement {
+    text-align: center;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+}
+
+.container_login_agreement {
+    height: auto;
+    width: 300px;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: white;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    position: absolute;
+    top: 25%;
+    left: 37%;
+}
+
+.container_login_agreement label {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    color: black;
+}
+
+.container_login_agreement input {
+    height: 40px;
+    width: 270px;
+    border: 1px solid black;
+    border-radius: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+}
+
+.container_login_agreement input:hover {
+    border: 2px solid navy;
+    transition: border 0.3s ease-in-out;
+}
+
+.container_login_agreement button {
+    height: 40px;
+    width: 270px;
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.container_login_agreement button:hover {
+    background-color: green;
+    border: none;
+    color: white;
+    transition: background-color 0.3s ease-in-out;
+}

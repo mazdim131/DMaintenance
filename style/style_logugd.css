@@ -1,0 +1,41 @@
+.container_logugd {
+    height: auto;
+    width: 500px;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: white;
+    text-align: center;
+    padding-bottom: 20px;
+    margin-left: 330px;
+}
+
+.container_logugd h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+    color: black;
+}
+
+.container_logugd p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    color: black;
+}
+
+.container_logugd input {
+    height: 40px;
+    width: 450px;
+    border: 1px solid black;
+    border-radius: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.container_logugd button {
+    height: 40px;
+    width: 450px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-top: 5px;
+}

@@ -1,0 +1,389 @@
+.navbar {
+    height: 80px;
+    width: 100%;
+    background-color: white;
+    border-radius: none;
+    border: none;
+}
+
+.navbar:hover {
+    background-color: #f0f0f0;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.btn_daftar {
+    height: 40px;
+    width: 565px;
+    border-radius: 5px;
+    margin-left: 50px;
+    background-color: white;
+    border: 1px solid black;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+}
+
+.btn_daftar:hover {
+    background-color: crimson;
+    transition: background-color 0.3s ease-in-out;
+    color: white;
+    border: none;
+}
+
+.btn_daftar_wa {
+    height: 40px;
+    width: 565px;
+    border-radius: 5px;
+    margin-left: 50px;
+    background-color: white;
+    border: 1px solid black;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+}
+
+.btn_daftar_wa:hover {
+    background-color: green;
+    transition: background-color 0.3s ease-in-out;
+    color: white;
+    border: none;
+}
+
+.btn_daftar_ig {
+    height: 40px;
+    width: 565px;
+    border-radius: 5px;
+    margin-left: 50px;
+    background-color: white;
+    border: 1px solid black;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+}
+
+.btn_daftar_ig:hover {
+    background-color: purple;
+    transition: background-color 0.3s ease-in-out;
+    color: white;
+    border: none;
+}
+
+.btn_daftar_fb {
+    height: 40px;
+    width: 565px;
+    border-radius: 5px;
+    margin-left: 50px;
+    background-color: white;
+    border: 1px solid black;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+}
+
+.btn_daftar_fb:hover {
+    background-color: blue;
+    transition: background-color 0.3s ease-in-out;
+    color: white;
+    border: none;
+}
+
+.footer {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    text-align: center;
+}
+
+.home {
+    position: absolute;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    margin-top: 27px;
+    margin-left: 50px;
+    text-decoration: none;
+}
+
+.home:hover {
+    color: silver;
+    transition: color 0.3s ease-in-out;
+}
+
+.pendaftaran {
+    position: absolute;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    margin-top: 27px;
+    margin-left: 150px;
+    text-decoration: none;
+}
+
+.pendaftaran:hover {
+    color: silver;
+    transition: color 0.3s ease-in-out;
+}
+
+.job {
+    position: absolute;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    margin-top: 27px;
+    margin-left: 250px;
+    text-decoration: none;
+}
+
+.job:hover {
+    color: silver;
+    transition: color 0.3s ease-in-out;
+}
+
+.panduan {
+    position: absolute;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    margin-top: 27px;
+    margin-left: 250px;
+    text-decoration: none;
+}
+
+.panduan:hover {
+    color: silver;
+    transition: color 0.3s ease-in-out;
+}
+
+.halaman_awal {
+    position: absolute;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    margin-top: 27px;
+    margin-left: 1050px;
+    text-decoration: none;
+}
+
+.halaman_awal:hover {
+    color: silver;
+    transition: color 0.3s ease-in-out;
+}
+
+.container_recruitment {
+    height: auto;
+    width: 700px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-top: 50px;
+    margin-left: 21%;
+}
+
+.tittle {
+    text-align: center;
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+}
+
+.tittle2 {
+    margin-top: 50px;
+    margin-left: 50px;
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+}
+
+.detail {
+    text-align: center;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+}
+
+.detail2 {
+    margin-left: 50px;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+}
+
+.container_recruitment label {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    color: black;
+    margin-left: 25px;
+}
+
+.container_recruitment input {
+    height: 40px;
+    width: 650px;
+    border: 1px solid black;
+    border-radius: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    margin-left: 25px;
+}
+
+.container_recruitment textarea {
+    height: auto;
+    width: 650px;
+    border: 1px solid black;
+    border-radius: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    margin-left: 25px
+}
+
+.container_recruitment button {
+    height: 40px;
+    width: 651px;
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+    border-radius: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    margin-top: 20px;
+    margin-left: 25px;
+}
+
+.container_recruitment button:hover {
+    background-color: crimson;
+    color: white;
+    border: none;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.container_job {
+    height: 400px;
+    width: auto;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    position: absolute;
+    margin-top: 5px;
+    margin-left: 700px;
+}
+
+.container_job:hover {
+    background-color: #f0f0f0;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.output {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.output:hover {
+    background-color: crimson;
+    color: white;
+    border-radius: 5px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.btn_view {
+    height: auto;
+    width: auto;
+    color: black;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+}
+
+.btn_view:hover {
+    background-color: crimson;
+    border: none;
+    color: white;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgb(0, 0, 0);
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 20px;
+    border: none;
+    width: 80%;
+    text-align: left;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.modal-content h2 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+}
+
+.row {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    text-align: center;
+}
+
+.raw {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    text-align: center;
+}
+
+.detail4 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    color: silver;
+}
+
+.detail4:hover {
+    background-color: yellow;
+    transition: backgroun-color 0.3s ease-in-out;
+    border-radius: 3px;
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.container_panduan h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+    color: black;
+    margin-top: 50px;
+    margin-left: 50px;
+    text-align: center;
+}
+
+.container_panduan p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    color: black;
+    margin-left: 50px;
+    text-align: center;
+}

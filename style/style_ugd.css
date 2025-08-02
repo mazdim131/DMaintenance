@@ -1,0 +1,65 @@
+.container_team {
+    height: 300px;
+    width: 200px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+.container_team2 {
+    height: 300px;
+    width: 200px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-left: 250px;
+    margin-top: 1px;
+    position: absolute;
+}
+
+.container_team3 {
+    height: 300px;
+    width: 200px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-left: 485px;
+    margin-top: 1px;
+    position: absolute;
+}
+
+.container_team4 {
+    height: 300px;
+    width: 200px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-left: 720px;
+    margin-top: 1px;
+    position: absolute;
+}
+
+.container_team5 {
+    height: 300px;
+    width: 200px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-left: 960px;
+    margin-top: 1px;
+    position: absolute;
+}
+
+img {
+    height: 200px;
+    border-radius: 5px;
+}
+
+.tittle {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: black;
+    text-align: center;
+    font-size: 25px;
+}

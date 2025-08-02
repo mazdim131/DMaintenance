@@ -1,0 +1,98 @@
+/* judul halaman */
+.top h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    color: black;
+    margin-top: 20px;
+    font-size: 30px;
+}
+
+.top p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    font-size: 13px;
+    color: black;
+}
+
+/* container pembalian item */
+.container_market {
+    height: 800px;
+    width: 500px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin-left: 355px;
+}
+
+.container_market p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    text-align: center;
+    color: black;
+}
+
+.container_market label {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    color: black;
+    margin-left: 20px;
+}
+
+.container_market input {
+    height: 40px;
+    width: 450px;
+    border: 1px solid black;
+    border-radius: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    margin-left: 20px;
+}
+
+.container_market input:hover {
+    border: 2px solid silver;
+    transition: border 0.3s ease-in-out;
+}
+
+.container_market button {
+    height: 40px;
+    width: 455px;
+    margin-top: 10px;
+    margin-left: 20px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+.container_market button:hover {
+    background-color: green;
+    transition: background-color 0.3s ease-in-out;
+    color: white;
+    border: none;
+}
+
+.container_market h3 {
+    margin-left: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: black;
+    text-align: center;
+}
+
+table {
+    text-align: center;
+    margin-left: 125px;
+}
+
+th {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+td {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+}
+
+td:hover {
+    background-color: yellow;
+    transition: background-color 0.3s ease-in-out;
+    border-radius: 5px;
+}

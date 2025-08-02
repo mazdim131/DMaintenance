@@ -1,0 +1,118 @@
+.pgw_ugd {
+    width: 600px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    height: auto;
+    margin-top: 20px;
+    padding-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    margin-left: 300px;
+    cursor: pointer;
+}
+
+.pgw_ugd:hover {
+    background-color: #f0f0f0;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.pgw_ugd h1 {
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+    color: red;
+    padding-top: 10px;
+}
+
+.pgw_ugd h1:hover {
+    color: green;
+    transition: color 0.3s ease-in-out;
+}
+
+.pgw_ugd th {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: black;
+    padding-left: 8px;
+}
+
+.pgw_ugd td {
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    padding-bottom: 5px;
+}
+
+.pgw_ugd td:hover {
+    background-color: yellow;
+    transition: background-color 0.3s ease-in-out;
+    border-radius: 5px;
+}
+
+table button {
+    background-color: red;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 12px;
+    border: none;
+    border-radius: 5px;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgb(0, 0, 0);
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 20px;
+    border: none;
+    width: 80%;
+    text-align: left;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.modal-content h2 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+}
+
+.row {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.detail {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    color: silver;
+}
+
+.detail:hover {
+    background-color: yellow;
+    transition: backgroun-color 0.3s ease-in-out;
+    border-radius: 3px;
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}

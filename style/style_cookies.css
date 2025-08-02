@@ -1,0 +1,52 @@
+.container_cookies {
+    height: 530px;
+    position: absolute;
+    top: 5%;
+    left: 37.5%;
+    width: 300px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+.tittle_cookies {
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: black;
+    margin-top: 30px;
+}
+
+.detail_cookies {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    color: black;
+    text-align: center;
+}
+
+.btn_cookies {
+    height: 30px;
+    width: 250px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-top: 5px;
+    margin-left: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+}
+
+.btn_cookies:hover {
+    background-color: crimson;
+    transition: background-color 0.3s ease-in-out;
+    border: none;
+    color: white;
+}
+
+.checkbox {
+    margin-left: 50px;
+}
+
+.detail_checkbox {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 11px;
+}

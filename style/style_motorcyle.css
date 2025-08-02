@@ -1,0 +1,176 @@
+/* halaman daftar service motor */
+/* container daftar service motor */
+.container_regis_motorcyle {
+    height: 500px;
+    width: 100%;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.button_regis_motorcyle {
+    background-color: white;
+    border: 1px solid black;
+    color: black;
+    height: 50px;
+    width: 500px;
+    margin-left: 145px;
+    margin-top: 10px;
+}
+
+/* isian container daftar service motor */
+.container_regis_motorcyle h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 40px;
+    text-align: center;
+    color: black;
+}
+
+.container_regis_motorcyle p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* btn varian service */
+.btn1 {
+    height: 50px;
+    width: 120px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-left: 260px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+}
+
+.btn2 {
+    height: 50px;
+    width: 120px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-left: 15px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+}
+
+.btn3 {
+    height: 50px;
+    width: 120px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-left: 15px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+}
+
+.btn4 {
+    height: 50px;
+    width: 120px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-left: 15px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+}
+
+.btn5 {
+    height: 50px;
+    width: 120px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-left: 15px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+}
+
+/* hover */
+.btn1:hover {
+    background-color: navy;
+    border: none;
+    color: white;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.btn2:hover {
+    background-color: navy;
+    border: none;
+    color: white;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.btn3:hover {
+    background-color: navy;
+    border: none;
+    color: white;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.btn4:hover {
+    background-color: navy;
+    border: none;
+    color: white;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.btn5:hover {
+    background-color: navy;
+    border: none;
+    color: white;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.name  {
+    height: 40px;
+    width: 900px;
+    border-radius: 10px;
+    border: 1px solid black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    color: black;
+}
+
+.container_regis_motorcyle input {
+    height: 40px;
+    width: 900px;
+    border-radius: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    color: black;
+    border: 1px solid black;
+    margin-top: 15px;
+    margin-left: 145px;
+}
+
+.container_regis_motorcyle input:hover {
+    border: 2px solid navy;
+    transition: border 0.3s ease-in-out;
+}
+
+.button_regis_motorcyle {
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    height: 40px;
+    width: 905px;
+    margin-top: 10px;
+    margin-left: 145px;
+    color: black;
+}
+
+.button_regis_motorcyle:hover {
+    background-color: navy;
+    border: none;
+    color: white;
+    transition: background-color 0.3s ease-in-out;
+}

@@ -1,0 +1,452 @@
+/* container */
+.container_log_motorcyle {
+    height: 300px;
+    width: 500px;
+    background-color: white;
+    border-radius: 5px;
+    border: 1px solid black;
+    margin-top: 20px;
+    margin-left: 70px;
+}
+
+.container_log_motorcyle:hover {
+    background-color: #f0f0f0;
+    transition: background-color 0.3s ease-in-out;
+}
+
+/* isian container */
+.container_log_motorcyle h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+    margin-left: 15px;
+    color: navy;
+}
+
+.container_log_motorcyle h1:hover {
+    color: silver;
+    transition: color 0.3s ease-in-out;
+}
+
+
+.container_log_motorcyle p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    margin-left: 15px;
+}
+
+/* type service */
+.b1 {
+    height: 40px;
+    width: auto;
+    background-color: white;
+    border-radius: 5px;
+    border: 1px solid black;
+    margin-left: 15px;
+}
+
+.b2 {
+    height: 40px;
+    width: auto;
+    background-color: white;
+    border-radius: 5px;
+    border: 1px solid black;
+    margin-left: 15px;
+}
+
+.b3 {
+    height: 40px;
+    width: auto;
+    background-color: white;
+    border-radius: 5px;
+    border: 1px solid black;
+    margin-left: 15px;
+}
+
+.b4 {
+    height: 40px;
+    width: auto;
+    background-color: white;
+    border-radius: 5px;
+    border: 1px solid black;
+    margin-left: 15px;
+}
+
+.b5 {
+    height: 40px;
+    width: auto;
+    background-color: white;
+    border-radius: 5px;
+    border: 1px solid black;
+    margin-left: 15px;
+}
+
+/* hover */
+.b1:hover {
+    background-color: navy;
+    border: none;
+    color: white;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.b2:hover {
+    background-color: navy;
+    border: none;
+    color: white;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.b3:hover {
+    background-color: navy;
+    border: none;
+    color: white;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.b4:hover {
+    background-color: navy;
+    border: none;
+    color: white;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.b5:hover {
+    background-color: navy;
+    border: none;
+    color: white;
+    transition: background-color 0.3s ease-in-out;
+}
+
+/* input */
+.container_log_motorcyle input {
+    height: 40px;
+    width: 445px;
+    border-radius: 10px;
+    margin-top: 5px;
+    background-color: white;
+    border: 1px solid black;
+    margin-left: 15px;
+}
+
+/* hover */
+.container_log_motorcyle input:hover {
+    border: 2px solid silver;
+    transition: border 0.3s ease-in-out;
+}
+
+/* button login */
+.button_log_motorcyle {
+    height: 40px;
+    width: 450px;
+    border-radius: 5px;
+    background-color: white;
+    border: 1px solid black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    color: black;
+    margin-left: 15px;
+    margin-top: 5px;
+}
+
+/* hover */
+.button_log_motorcyle:hover {
+    background-color: navy;
+    border: none;
+    color: white;
+    transition: background-color 0.3s ease-in-out;
+}
+
+/* container gawat darurat(ugd) */
+.container_gd {
+    height: 300px;
+    width: 500px;
+    background-color: white;
+    border-radius: 5px;
+    border: 1px solid black;
+    margin-top: 1px;
+    position: absolute;
+    margin-left: 640px;
+}
+
+.container_gd:hover {
+    background-color: #f0f0f0;
+    transition: background-color 0.3s ease-in-out;
+}
+
+/* isian container gd */
+.container_gd h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+    margin-left: 20px;
+    color: red;
+}
+
+.container_gd h1:hover {
+    color: green;
+    transition: color 0.3s ease-in-out;
+}
+
+.container_gd p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    margin-left: 20px;
+}
+
+.container_gd input {
+    height: 25px;
+    width: 445px;
+    border-radius: 10px;
+    margin-top: 5px;
+    background-color: white;
+    border: 1px solid black;
+    margin-left: 23px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+}
+
+.container_gd input:hover {
+    border: 2px solid navy;
+    transition: border 0.3s ease-in-out;
+}
+
+.button_gd {
+    height: 40px;
+    width: 450px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-left: 23px;
+    margin-top: 10px;
+}
+
+.button_gd:hover {
+    background-color: green;
+    transition: background-color 0.3s ease-in-out;
+    color: white;
+    border: none;
+}
+
+.statement {
+    height: 30px;
+    background-color: white;
+    border-radius: 4px;
+    width: 450px;
+    margin-left: 23px;
+    border: 1px solid black;
+    margin-top: 10px;
+}
+
+.statement:hover {
+    background-color: red;
+    transition: background-color 0.3s ease-in-out;
+    color: white;
+    border: none;
+}
+
+.produk h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+    margin-left: 65px;
+    color: navy;
+}
+
+.produk h1:hover {
+    color: silver;
+    transition: color 0.3s ease-in-out;
+}
+
+.produk p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    margin-left: 65px;
+}
+
+/* container produk */
+.container_produk1 {
+    height: 200px;
+    width: 500px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin-left: 65px;
+}
+
+.container_produk1:hover {
+    background-color: #f0f0f0;
+    transition: background-color 0.3 ease-in-out;
+}
+
+.container_produk1 img {
+    height: 200px;
+    border-radius: 10px;
+}
+
+.container_produk1 h1 {
+    position: absolute;
+    color: navy;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+    margin-left: 200px;
+}
+
+.container_produk1 h1:hover {
+    color: silver;
+    transition: color 0.3s ease-in-out;
+}
+
+.container_produk1 p {
+    position: absolute;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    margin-left: 200px;
+    margin-top: 50px;
+}
+
+.container_produk1 button {
+    position: absolute;
+    height: 40px;
+    width: 220px;
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    margin-left: 200px;
+    margin-top: 130px;
+}
+
+.container_produk1 button:hover {
+    background-color: navy;
+    transition: background-color 0.3s ease-in-out;
+    color: white;
+    border: none;
+}
+
+
+.container_produk2 {
+    position: absolute;
+    height: 200px;
+    width: 500px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin-left: 640px;
+    margin-top: 108px;
+}
+
+.container_produk2:hover {
+    background-color: #f0f0f0;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.container_produk2 img {
+    height: 400px;
+    border-radius: 10px;
+    width: 150px;
+}
+
+.container_produk2 h1 {
+    position: absolute;
+    color: navy;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+    margin-left: 200px;
+}
+
+.container_produk2 h1:hover {
+    color: silver;
+    transition: color 0.3s ease-in-out;
+}
+
+.container_produk2 p {
+    position: absolute;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    margin-left: 200px;
+    margin-top: 50px;
+}
+
+.container_produk2 button {
+    position: absolute;
+    height: 40px;
+    width: 220px;
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    margin-left: 200px;
+    margin-top: 130px;
+}
+
+.container_produk2 button:hover {
+    background-color: navy;
+    transition: background-color 0.3s ease-in-out;
+    color: white;
+    border: none;
+}
+
+.container_produk2_klo {
+    position: absolute;
+    height: 200px;
+    width: 500px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin-left: 640px;
+    margin-top: 310px;
+}
+
+.container_produk2_klo:hover {
+    background-color: #f0f0f0;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.container_produk2_klo img {
+    height: 200px;
+    border-radius: 10px;
+    width: 150px;
+}
+
+.container_produk2_klo h1 {
+    position: absolute;
+    color: navy;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+    margin-left: 200px;
+}
+
+.container_produk2_klo h1:hover {
+    color: silver;
+    transition: color 0.3s ease-in-out;
+}
+
+.container_produk2_klo p {
+    position: absolute;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    margin-left: 200px;
+    margin-top: 50px;
+}
+
+.container_produk2_klo button {
+    position: absolute;
+    height: 40px;
+    width: 220px;
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    margin-left: 200px;
+    margin-top: 130px;
+}
+
+.container_produk2_klo button:hover {
+    background-color: navy;
+    transition: background-color 0.3s ease-in-out;
+    color: white;
+    border: none;
+}

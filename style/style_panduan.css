@@ -1,0 +1,44 @@
+.tittle {
+    text-align: center;
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.tittle_p {
+    text-align: center;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+}
+
+.form_pendaftaran_service {
+    margin-left: 330px;
+}
+
+.navbar_ {
+    margin-left: 150px;
+}
+
+.pengaturan_akun {
+    margin-left: 450px;
+}
+
+.form_registrasi {
+    margin-left: 370px;
+}
+
+.form_gawatdarurat {
+    margin-left: 370px;
+}
+
+.ugd_spesialis {
+    margin-left: 240px;
+}
+
+.marketplace {
+    margin-left: 280px;
+}
+
+.form_marketplace {
+    margin-left: 410px;
+}

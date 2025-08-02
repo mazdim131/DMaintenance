@@ -1,0 +1,23 @@
+.tittle_ {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: black;
+    text-align: center;
+}
+
+.tittle_:hover {
+    color: silver;
+    transition: color 0.3s ease-in-out;
+}
+
+.detail_ {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: black;
+    font-size: 13px;
+    text-align: center;
+}
+
+.detail_:hover {
+    background-color: yellow;
+    border-radius: 50px;
+    transition: background-color 0.3s ease-in-out;
+}

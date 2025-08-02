@@ -1,0 +1,95 @@
+.tittle-top {
+    text-align: center;
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 20px;
+}
+
+.tittle-p {
+    text-align: center;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+/* container registrasi */
+.container_register {
+    height: 300px;
+    width: 500px;
+    border-radius: 5px;
+    border: none;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+    padding: 20px 20px;
+    margin-left: 335px;
+    margin-top: 20px;
+}
+
+/* isian container registrasi */
+.container_register h1 {
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 40px;
+    text-align: center;
+}
+
+.container_register h1:hover {
+    color: silver;
+    transition: color 0.3s ease-in-out;
+}
+
+.container_register p {
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    text-align: center;
+}
+
+.container_register input {
+    height: 40px;
+    width: 400px;
+    border-radius: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    border: 1px solid black;
+    margin-left: 45px;
+    margin-top: 5px;
+}
+
+.container_register button {
+    height: 40px;
+    width: 405px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-left: 45px;
+    margin-top: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+}
+
+/* hover */
+.container_register input:hover {
+    border: 2px solid silver;
+    transition: border 0.3s ease-in-out;
+}
+
+.container_register button:hover {
+    background-color: navy;
+    border: none;
+    color: white;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.sesi_username_success {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    color: silver;
+    font-size: 13px;
+}
+
+.sesi_username_error {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    color: silver;
+    font-size: 13px;
+}
